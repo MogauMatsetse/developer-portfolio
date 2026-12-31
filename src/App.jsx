@@ -148,7 +148,7 @@ export default function App() {
       <section id="top" className="hero">
         <div className="container hero-content">
           <span className="badge">Open to Work • Johannesburg, South Africa</span>
-          <h1>Mogau Sebong Matsetse</h1>
+          <h1>Mogau Matsetse</h1>
           <h2>
             Full-Stack &amp; Cloud Developer &bull; IT Support &amp; Network
             Infrastructure Specialist
@@ -356,7 +356,7 @@ export default function App() {
             </a>
           </div>
           <p className="copyright">
-            &copy; {new Date().getFullYear()} Mogau Sebong Matsetse &bull;
+            &copy; {new Date().getFullYear()} Mogau Matsetse &bull;
             Marshalltown, Johannesburg, South Africa
           </p>
         </div>
